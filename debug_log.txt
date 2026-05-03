@@ -1,0 +1,78 @@
+[2025-06-20 14:07:04] Kelas yang tersedia: Array
+(
+    [0] => 3B
+)
+
+[2025-06-20 14:07:22] Kelas yang tersedia: Array
+(
+    [0] => 3B
+)
+
+[2025-06-20 14:07:22] Form disubmit dengan method POST
+[2025-06-20 14:07:22] POST data: Array
+(
+    [tanggal] => 2025-06-20
+    [kelas] => 3B
+)
+
+[2025-06-20 14:07:22] Redirect ke absensi.php dengan kelas=3B dan tanggal=2025-06-20
+[2025-06-20 14:07:36] Kelas yang tersedia: Array
+(
+    [0] => 3B
+)
+
+[2025-06-20 14:08:23] Kelas yang tersedia: Array
+(
+    [0] => 3B
+)
+
+[2025-06-20 14:08:50] Kelas yang tersedia: Array
+(
+    [0] => 3B
+)
+
+[2025-06-20 14:08:52] Kelas yang tersedia: Array
+(
+    [0] => 3B
+)
+
+[2025-06-20 14:09:07] Kelas yang tersedia: Array
+(
+    [0] => 3B
+)
+
+[2025-06-20 14:09:07] Kelas yang tersedia: Array
+(
+    [0] => 3B
+)
+
+[2025-06-20 14:09:43] Kelas yang tersedia: Array
+(
+    [0] => 3B
+)
+
+[2025-06-20 14:09:44] Kelas yang tersedia: Array
+(
+    [0] => 3B
+)
+
+[2025-06-20 14:10:12] Kelas yang tersedia: Array
+(
+    [0] => 3B
+)
+
+[2025-06-20 14:10:12] Kelas yang tersedia: Array
+(
+    [0] => 3B
+)
+
+[2025-06-20 14:11:21] Kelas yang tersedia: Array
+(
+    [0] => 3B
+)
+
+[2025-06-20 14:11:22] Kelas yang tersedia: Array
+(
+    [0] => 3B
+)
+
